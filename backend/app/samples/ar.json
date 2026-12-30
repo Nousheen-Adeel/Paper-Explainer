@@ -1,0 +1,214 @@
+{
+ "doc_type": "bill",
+ "src": "ar",
+ "title": {
+  "ur": "بجلی کا بل (عربی)",
+  "ro": "Bijli ka bill (Arabic)",
+  "en": "Electricity bill (Arabic)"
+ },
+ "lines": [
+  {
+   "t": "head",
+   "o": "شركة النور للكهرباء — فاتورة الكهرباء",
+   "en": "Al-Noor Electricity Company — ELECTRICITY BILL",
+   "ur": "النور الیکٹرسٹی کمپنی — بجلی کا بل",
+   "ro": "Al-Noor Electricity Company — Bijli ka bill"
+  },
+  {
+   "t": "kv",
+   "o": "اسم المشترك",
+   "en": "Subscriber name",
+   "ur": "صارف کا نام",
+   "ro": "Saarif ka naam",
+   "vo": "محمد العتيبي",
+   "ven": "Mohammed Al-Otaibi",
+   "vur": "محمد العتیبی",
+   "vro": "Mohammed Al-Otaibi"
+  },
+  {
+   "t": "kv",
+   "o": "رقم الحساب",
+   "en": "Account number",
+   "ur": "اکاؤنٹ نمبر",
+   "ro": "Account number",
+   "vo": "30-4471-882",
+   "ven": "30-4471-882",
+   "vur": "30-4471-882",
+   "vro": "30-4471-882"
+  },
+  {
+   "t": "kv",
+   "o": "شهر الفاتورة",
+   "en": "Billing month",
+   "ur": "بل کا مہینہ",
+   "ro": "Bill ka mahina",
+   "vo": "نوفمبر 2026",
+   "ven": "November 2026",
+   "vur": "نومبر 2026",
+   "vro": "November 2026"
+  },
+  {
+   "t": "kv",
+   "o": "القراءة السابقة",
+   "en": "Previous reading",
+   "ur": "پچھلی ریڈنگ",
+   "ro": "Pichli reading",
+   "vo": "18,240",
+   "ven": "18,240",
+   "vur": "18,240",
+   "vro": "18,240"
+  },
+  {
+   "t": "kv",
+   "o": "القراءة الحالية",
+   "en": "Current reading",
+   "ur": "موجودہ ریڈنگ",
+   "ro": "Mojooda reading",
+   "vo": "18,668",
+   "ven": "18,668",
+   "vur": "18,668",
+   "vro": "18,668"
+  },
+  {
+   "t": "kv",
+   "o": "الاستهلاك",
+   "en": "Consumption",
+   "ur": "استعمال شدہ بجلی",
+   "ro": "Istemaal shuda bijli",
+   "vo": "428 كيلوواط ساعة",
+   "ven": "428 kWh",
+   "vur": "428 کلو واٹ آور",
+   "vro": "428 kWh"
+  },
+  {
+   "t": "kv",
+   "o": "قيمة الاستهلاك",
+   "en": "Energy charge",
+   "ur": "بجلی کی قیمت",
+   "ro": "Bijli ki qeemat",
+   "vo": "171.20 ر.س",
+   "ven": "SAR 171.20",
+   "vur": "171.20 ریال",
+   "vro": "171.20 Riyal"
+  },
+  {
+   "t": "kv",
+   "o": "رسوم العداد",
+   "en": "Meter fee",
+   "ur": "میٹر کی فیس",
+   "ro": "Meter ki fees",
+   "vo": "10.00 ر.س",
+   "ven": "SAR 10.00",
+   "vur": "10.00 ریال",
+   "vro": "10.00 Riyal"
+  },
+  {
+   "t": "kv",
+   "o": "ضريبة القيمة المضافة (15%)",
+   "en": "VAT (15%)",
+   "ur": "ویلیو ایڈڈ ٹیکس (15%)",
+   "ro": "Value Added Tax (15%)",
+   "vo": "27.18 ر.س",
+   "ven": "SAR 27.18",
+   "vur": "27.18 ریال",
+   "vro": "27.18 Riyal"
+  },
+  {
+   "t": "total",
+   "o": "المبلغ المستحق",
+   "en": "Amount due",
+   "ur": "قابلِ ادائیگی رقم",
+   "ro": "Qabil-e-adaigi raqam",
+   "vo": "208.38 ر.س",
+   "ven": "SAR 208.38",
+   "vur": "208.38 ریال",
+   "vro": "208.38 Riyal"
+  },
+  {
+   "t": "kv",
+   "o": "آخر موعد للسداد",
+   "en": "Due date",
+   "ur": "آخری تاریخ",
+   "ro": "Aakhri tareekh",
+   "vo": "20/12/2026",
+   "ven": "20/12/2026",
+   "vur": "20/12/2026",
+   "vro": "20/12/2026"
+  },
+  {
+   "t": "para",
+   "o": "يُرجى سداد الفاتورة قبل الموعد المحدد لتجنّب غرامة تأخير قدرها 15.00 ر.س.",
+   "en": "Please pay the bill before the due date to avoid a late fee of SAR 15.00.",
+   "ur": "براہِ کرم آخری تاریخ سے پہلے بل ادا کریں، ورنہ 15.00 ریال تاخیری جرمانہ لگے گا۔",
+   "ro": "Barah-e-karam aakhri tareekh se pehle bill ada karen, warna 15.00 riyal late fee lage gi."
+  }
+ ],
+ "summary": [
+  {
+   "ur": "اس مہینے آپ نے 428 کلو واٹ آور بجلی استعمال کی۔",
+   "ro": "Is mahine aap ne 428 kilowatt-hour bijli istemaal ki.",
+   "en": "This month you used 428 kWh of electricity."
+  },
+  {
+   "ur": "کل قابلِ ادائیگی رقم 208.38 ریال ہے، جس میں 27.18 ریال ٹیکس شامل ہے۔",
+   "ro": "Kul qabil-e-adaigi raqam 208.38 riyal hai, jis mein 27.18 riyal tax shamil hai.",
+   "en": "The total due is SAR 208.38, which includes SAR 27.18 of VAT."
+  },
+  {
+   "ur": "20 دسمبر 2026 تک ادا کریں، ورنہ 15.00 ریال جرمانہ لگے گا۔",
+   "ro": "20 December 2026 tak ada karen, warna 15.00 riyal jurmana lage ga.",
+   "en": "Pay by 20 December 2026, or a SAR 15.00 late fee applies."
+  }
+ ],
+ "todo": {
+  "label": {
+   "ur": "آپ کو کیا کرنا ہے",
+   "ro": "Aap ko kya karna hai",
+   "en": "What you should do"
+  },
+  "text": {
+   "ur": "20 دسمبر 2026 سے پہلے 208.38 ریال ادا کریں۔",
+   "ro": "20 December 2026 se pehle 208.38 riyal ada karen.",
+   "en": "Pay SAR 208.38 before 20 December 2026."
+  }
+ },
+ "terms": [
+  {
+   "term": {
+    "ur": "ویلیو ایڈڈ ٹیکس",
+    "ro": "VAT",
+    "en": "VAT"
+   },
+   "meaning": {
+    "ur": "حکومت کا ٹیکس جو بل کی رقم پر 15 فیصد لگتا ہے۔",
+    "ro": "Hukumat ka tax jo bill ki raqam par 15 percent lagta hai.",
+    "en": "A government tax of 15% added to the bill."
+   }
+  },
+  {
+   "term": {
+    "ur": "میٹر کی فیس",
+    "ro": "Meter fee",
+    "en": "Meter fee"
+   },
+   "meaning": {
+    "ur": "میٹر کے استعمال اور دیکھ بھال کی مقررہ فیس۔",
+    "ro": "Meter ke istemaal aur dekh bhaal ki muqarrara fees.",
+    "en": "A fixed fee for the meter and its upkeep."
+   }
+  },
+  {
+   "term": {
+    "ur": "تاخیری جرمانہ",
+    "ro": "Late fee",
+    "en": "Late fee"
+   },
+   "meaning": {
+    "ur": "آخری تاریخ کے بعد ادا کرنے پر اضافی رقم۔",
+    "ro": "Aakhri tareekh ke baad ada karne par izafi raqam.",
+    "en": "Extra money charged if you pay after the due date."
+   }
+  }
+ ],
+ "caution": null
+}

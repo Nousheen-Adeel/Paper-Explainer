@@ -1,0 +1,26 @@
+# One command: docker compose up --build
+# Services: PostgreSQL, Redis, API (FastAPI), Web (Next.js)
+services:
+  db:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: samajh, POSTGRES_PASSWORD: samajh, POSTGRES_DB: samajh }
+    volumes: [pgdata:/var/lib/postgresql/data]
+  redis:
+    image: redis:7-alpine
+  api:
+    build: ./backend
+    env_file: ./backend/.env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://samajh:samajh@db/samajh
+      REDIS_URL: redis://redis:6379/0
+      FRONTEND_ORIGIN: http://localhost:3000
+    depends_on: [db, redis]
+    ports: ["8000:8000"]
+  web:
+    build: ./frontend
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8000/api/v1
+    depends_on: [api]
+    ports: ["3000:3000"]
+volumes:
+  pgdata:

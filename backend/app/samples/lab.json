@@ -1,0 +1,257 @@
+{
+ "doc_type": "lab",
+ "title": {
+  "ur": "لیب رپورٹ",
+  "ro": "Lab report",
+  "en": "Lab report"
+ },
+ "lines": [
+  {
+   "t": "head",
+   "en": "Sample Diagnostic Laboratory — BLOOD COUNT & VITAMIN PANEL",
+   "ur": "نمونہ تشخیصی لیبارٹری — خون اور وٹامن کی جانچ",
+   "ro": "Namoona tashkheesi laboratory — Khoon aur vitamin ki jaanch"
+  },
+  {
+   "t": "kv",
+   "en": "Patient",
+   "ur": "مریضہ",
+   "ro": "Mareeza",
+   "ven": "Ayesha Khan, 32 Y / F",
+   "vur": "عائشہ خان، 32 سال / خاتون",
+   "vro": "Ayesha Khan, 32 saal / khatoon"
+  },
+  {
+   "t": "th",
+   "cols": [
+    {
+     "en": "Test",
+     "ur": "ٹیسٹ",
+     "ro": "Test"
+    },
+    {
+     "en": "Result",
+     "ur": "نتیجہ",
+     "ro": "Nateeja"
+    },
+    {
+     "en": "Report Range",
+     "ur": "رپورٹ کی حد",
+     "ro": "Report ki hadd"
+    },
+    {
+     "en": "Flag",
+     "ur": "نشان",
+     "ro": "Nishan"
+    }
+   ]
+  },
+  {
+   "t": "row",
+   "cols": [
+    {
+     "en": "Hemoglobin",
+     "ur": "ہیموگلوبن",
+     "ro": "Hemoglobin"
+    },
+    {
+     "en": "12.8 g/dL",
+     "ur": "12.8 g/dL",
+     "ro": "12.8 g/dL"
+    },
+    {
+     "en": "12.0 – 15.5",
+     "ur": "12.0 – 15.5",
+     "ro": "12.0 – 15.5"
+    },
+    {
+     "en": "—",
+     "ur": "—",
+     "ro": "—"
+    }
+   ],
+   "flag": false
+  },
+  {
+   "t": "row",
+   "cols": [
+    {
+     "en": "WBC Count",
+     "ur": "سفید خلیے",
+     "ro": "Safaid khaliye"
+    },
+    {
+     "en": "6.4 ×10³/µL",
+     "ur": "6.4 ×10³/µL",
+     "ro": "6.4 ×10³/µL"
+    },
+    {
+     "en": "4.0 – 11.0",
+     "ur": "4.0 – 11.0",
+     "ro": "4.0 – 11.0"
+    },
+    {
+     "en": "—",
+     "ur": "—",
+     "ro": "—"
+    }
+   ],
+   "flag": false
+  },
+  {
+   "t": "row",
+   "cols": [
+    {
+     "en": "Platelets",
+     "ur": "پلیٹ لیٹس",
+     "ro": "Platelets"
+    },
+    {
+     "en": "245 ×10³/µL",
+     "ur": "245 ×10³/µL",
+     "ro": "245 ×10³/µL"
+    },
+    {
+     "en": "150 – 450",
+     "ur": "150 – 450",
+     "ro": "150 – 450"
+    },
+    {
+     "en": "—",
+     "ur": "—",
+     "ro": "—"
+    }
+   ],
+   "flag": false
+  },
+  {
+   "t": "row",
+   "cols": [
+    {
+     "en": "RBC Count",
+     "ur": "سرخ خلیے",
+     "ro": "Surkh khaliye"
+    },
+    {
+     "en": "4.5 ×10⁶/µL",
+     "ur": "4.5 ×10⁶/µL",
+     "ro": "4.5 ×10⁶/µL"
+    },
+    {
+     "en": "3.9 – 5.0",
+     "ur": "3.9 – 5.0",
+     "ro": "3.9 – 5.0"
+    },
+    {
+     "en": "—",
+     "ur": "—",
+     "ro": "—"
+    }
+   ],
+   "flag": false
+  },
+  {
+   "t": "row",
+   "cols": [
+    {
+     "en": "Vitamin D",
+     "ur": "وٹامن ڈی",
+     "ro": "Vitamin D"
+    },
+    {
+     "en": "18 ng/mL",
+     "ur": "18 ng/mL",
+     "ro": "18 ng/mL"
+    },
+    {
+     "en": "30 – 100",
+     "ur": "30 – 100",
+     "ro": "30 – 100"
+    },
+    {
+     "en": "L",
+     "ur": "L، رپورٹ کے مطابق کم",
+     "ro": "L, report ke mutabiq kam"
+    }
+   ],
+   "flag": true
+  }
+ ],
+ "summary": [
+  {
+   "ur": "رپورٹ میں 5 ٹیسٹ ہیں۔",
+   "ro": "Report mein 5 test hain.",
+   "en": "The report has 5 tests."
+  },
+  {
+   "ur": "ہر ٹیسٹ کے آگے وہی حد لکھی ہے جو لیب نے رپورٹ میں دی ہے۔",
+   "ro": "Har test ke aage wohi hadd likhi hai jo lab ne report mein di hai.",
+   "en": "Each test shows the range the lab itself printed."
+  },
+  {
+   "ur": "صرف وٹامن ڈی پر لیب نے L کا نشان لگایا ہے، یعنی نتیجہ رپورٹ کی دی ہوئی حد سے نیچے ہے۔",
+   "ro": "Sirf Vitamin D par lab ne L ka nishan lagaya hai, yaani nateeja report ki di hui hadd se neeche hai.",
+   "en": "Only Vitamin D carries the lab's L flag: the result is below the printed range."
+  },
+  {
+   "ur": "اس کا کیا مطلب ہے، یہ صرف آپ کا ڈاکٹر بتا سکتا ہے۔",
+   "ro": "Is ka kya matlab hai, yeh sirf aap ka doctor bata sakta hai.",
+   "en": "What it means is for your doctor to say."
+  }
+ ],
+ "todo": {
+  "label": {
+   "ur": "آپ کو کیا کرنا ہے",
+   "ro": "Aap ko kya karna hai",
+   "en": "What you should do"
+  },
+  "text": {
+   "ur": "رپورٹ اپنے ڈاکٹر کو دکھائیں۔ ہم بیماری کا فیصلہ نہیں کرتے۔",
+   "ro": "Report apne doctor ko dikhayen. Hum bimari ka faisla nahi karte.",
+   "en": "Show the report to your doctor. We do not judge illness."
+  }
+ },
+ "terms": [
+  {
+   "term": {
+    "ur": "ہیموگلوبن",
+    "ro": "Hemoglobin",
+    "en": "Hemoglobin"
+   },
+   "meaning": {
+    "ur": "خون کے سرخ خلیوں میں موجود مادہ جو جسم میں آکسیجن پہنچاتا ہے۔",
+    "ro": "Khoon ke surkh khaliyon mein maujood maada jo jism mein oxygen pahunchata hai.",
+    "en": "The substance in red blood cells that carries oxygen."
+   }
+  },
+  {
+   "term": {
+    "ur": "پلیٹ لیٹس",
+    "ro": "Platelets",
+    "en": "Platelets"
+   },
+   "meaning": {
+    "ur": "خون جمانے میں مدد دینے والے چھوٹے ذرات۔",
+    "ro": "Khoon jamane mein madad dene wale chhote zarraat.",
+    "en": "Tiny particles that help blood clot."
+   }
+  },
+  {
+   "term": {
+    "ur": "رپورٹ کی حد",
+    "ro": "Report ki hadd",
+    "en": "Report range"
+   },
+   "meaning": {
+    "ur": "لیب کی لکھی ہوئی وہ حد جس سے نتیجے کو ملا کر دیکھا جاتا ہے۔",
+    "ro": "Lab ki likhi hui woh hadd jis se nateeje ko mila kar dekha jata hai.",
+    "en": "The range printed by the lab to compare the result against."
+   }
+  }
+ ],
+ "caution": {
+  "ur": "ہم صرف وہی حدیں دکھاتے ہیں جو رپورٹ میں لکھی ہیں۔ بیماری کا فیصلہ نہیں کرتے۔",
+  "ro": "Hum sirf wohi hadden dikhate hain jo report mein likhi hain. Bimari ka faisla nahi karte.",
+  "en": "We only show the ranges printed in the report. We never diagnose."
+ }
+}

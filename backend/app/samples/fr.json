@@ -1,0 +1,158 @@
+{
+ "doc_type": "bill",
+ "src": "fr",
+ "title": {
+  "ur": "ٹیلی کام بل (فرانسیسی)",
+  "ro": "Telecom bill (French)",
+  "en": "Telecom bill (French)"
+ },
+ "lines": [
+  {
+   "t": "head",
+   "o": "Nova Télécom — FACTURE",
+   "en": "Nova Telecom — INVOICE",
+   "ur": "نووا ٹیلی کام — بل",
+   "ro": "Nova Telecom — Bill"
+  },
+  {
+   "t": "kv",
+   "o": "Client",
+   "en": "Customer",
+   "ur": "صارف",
+   "ro": "Saarif",
+   "vo": "Camille Dubois",
+   "ven": "Camille Dubois",
+   "vur": "Camille Dubois",
+   "vro": "Camille Dubois"
+  },
+  {
+   "t": "kv",
+   "o": "Numéro de contrat",
+   "en": "Contract number",
+   "ur": "معاہدہ نمبر",
+   "ro": "Muaahida number",
+   "vo": "FR-208-55-3917",
+   "ven": "FR-208-55-3917",
+   "vur": "FR-208-55-3917",
+   "vro": "FR-208-55-3917"
+  },
+  {
+   "t": "kv",
+   "o": "Période",
+   "en": "Billing period",
+   "ur": "بل کی مدت",
+   "ro": "Bill ki muddat",
+   "vo": "01/11/2026 – 30/11/2026",
+   "ven": "01/11/2026 – 30/11/2026",
+   "vur": "01/11/2026 – 30/11/2026",
+   "vro": "01/11/2026 – 30/11/2026"
+  },
+  {
+   "t": "kv",
+   "o": "Abonnement Fibre 500 Mb/s",
+   "en": "Fibre 500 Mbps plan",
+   "ur": "فائبر 500 ایم بی پی ایس پیکج",
+   "ro": "Fibre 500 Mbps package",
+   "vo": "29,99 €",
+   "ven": "€29.99",
+   "vur": "29.99 یورو",
+   "vro": "29.99 Euro"
+  },
+  {
+   "t": "kv",
+   "o": "Option TV",
+   "en": "TV option",
+   "ur": "ٹی وی آپشن",
+   "ro": "TV option",
+   "vo": "5,00 €",
+   "ven": "€5.00",
+   "vur": "5.00 یورو",
+   "vro": "5.00 Euro"
+  },
+  {
+   "t": "total",
+   "o": "Total TTC",
+   "en": "Total incl. tax",
+   "ur": "کل رقم (ٹیکس سمیت)",
+   "ro": "Kul raqam (tax samet)",
+   "vo": "34,99 €",
+   "ven": "€34.99",
+   "vur": "34.99 یورو",
+   "vro": "34.99 Euro"
+  },
+  {
+   "t": "kv",
+   "o": "Date limite de paiement",
+   "en": "Payment deadline",
+   "ur": "ادائیگی کی آخری تاریخ",
+   "ro": "Adaigi ki aakhri tareekh",
+   "vo": "15/12/2026",
+   "ven": "15/12/2026",
+   "vur": "15/12/2026",
+   "vro": "15/12/2026"
+  },
+  {
+   "t": "para",
+   "o": "Le prélèvement automatique sera effectué le 12/12/2026. En cas de rejet, des frais de 8,00 € peuvent s'appliquer.",
+   "en": "The automatic debit will be taken on 12/12/2026. If it is rejected, a fee of €8.00 may apply.",
+   "ur": "خودکار کٹوتی 12/12/2026 کو ہوگی۔ اگر کٹوتی ناکام ہو جائے تو 8.00 یورو فیس لگ سکتی ہے۔",
+   "ro": "Khud-kaar katouti 12/12/2026 ko hogi. Agar katouti nakaam ho jaye to 8.00 euro fees lag sakti hai."
+  }
+ ],
+ "summary": [
+  {
+   "ur": "یہ نومبر 2026 کا فائبر انٹرنیٹ اور ٹی وی کا بل ہے۔",
+   "ro": "Ye November 2026 ka fibre internet aur TV ka bill hai.",
+   "en": "This is the November 2026 bill for fibre internet and TV."
+  },
+  {
+   "ur": "ٹیکس سمیت کل رقم 34.99 یورو ہے۔",
+   "ro": "Tax samet kul raqam 34.99 euro hai.",
+   "en": "The total including tax is €34.99."
+  },
+  {
+   "ur": "رقم 12/12/2026 کو آپ کے بینک سے خود بخود کٹ جائے گی۔",
+   "ro": "Raqam 12/12/2026 ko aap ke bank se khud-ba-khud kat jaye gi.",
+   "en": "The money will be taken from your bank automatically on 12/12/2026."
+  }
+ ],
+ "todo": {
+  "label": {
+   "ur": "آپ کو کیا کرنا ہے",
+   "ro": "Aap ko kya karna hai",
+   "en": "What you should do"
+  },
+  "text": {
+   "ur": "12/12/2026 سے پہلے اکاؤنٹ میں 34.99 یورو رکھیں۔",
+   "ro": "12/12/2026 se pehle account mein 34.99 euro rakhen.",
+   "en": "Keep €34.99 in your account before 12/12/2026."
+  }
+ },
+ "terms": [
+  {
+   "term": {
+    "ur": "ٹیکس سمیت (TTC)",
+    "ro": "TTC (tax included)",
+    "en": "TTC (tax included)"
+   },
+   "meaning": {
+    "ur": "وہ رقم جس میں ٹیکس پہلے سے شامل ہے۔",
+    "ro": "Wo raqam jis mein tax pehle se shamil hai.",
+    "en": "The price with tax already included."
+   }
+  },
+  {
+   "term": {
+    "ur": "خودکار کٹوتی",
+    "ro": "Automatic debit",
+    "en": "Automatic debit"
+   },
+   "meaning": {
+    "ur": "آپ کے بینک اکاؤنٹ سے رقم خود بخود کٹ جاتی ہے۔",
+    "ro": "Aap ke bank account se raqam khud-ba-khud kat jati hai.",
+    "en": "Money is taken from your bank account automatically."
+   }
+  }
+ ],
+ "caution": null
+}

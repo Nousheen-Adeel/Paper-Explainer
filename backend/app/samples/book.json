@@ -1,0 +1,102 @@
+{
+ "doc_type": "book",
+ "title": {
+  "ur": "میٹرک کی کتاب",
+  "ro": "Matric ki kitab",
+  "en": "School textbook"
+ },
+ "lines": [
+  {
+   "t": "head",
+   "en": "Biology · Chapter 5 — Photosynthesis",
+   "ur": "حیاتیات · باب 5 — ضیائی تالیف (فوٹوسنتھیسس)",
+   "ro": "Hayaatiyat · Baab 5 — Ziyaai taleef (photosynthesis)"
+  },
+  {
+   "t": "para",
+   "en": "Photosynthesis is the process by which green plants prepare their own food. Plants take in carbon dioxide from the air and water from the soil. With the help of sunlight, they change these into glucose and release oxygen.",
+   "ur": "ضیائی تالیف وہ عمل ہے جس کے ذریعے سبز پودے اپنی غذا خود تیار کرتے ہیں۔ پودے ہوا سے کاربن ڈائی آکسائیڈ اور مٹی سے پانی لیتے ہیں۔ سورج کی روشنی کی مدد سے وہ انہیں گلوکوز میں بدل دیتے ہیں اور آکسیجن خارج کرتے ہیں۔",
+   "ro": "Ziyaai taleef woh amal hai jis ke zariye sabz paudhay apni ghiza khud tayyar karte hain. Paudhay hawa se carbon dioxide aur mitti se pani lete hain. Sooraj ki roshni ki madad se woh unhein glucose mein badal dete hain aur oxygen kharij karte hain."
+  },
+  {
+   "t": "para",
+   "en": "Chlorophyll, the green pigment found in chloroplasts, absorbs sunlight. This energy is used to join carbon dioxide and water to form glucose.",
+   "ur": "کلوروفل، جو کلوروپلاسٹ میں پایا جانے والا سبز رنگ ہے، سورج کی روشنی جذب کرتا ہے۔ یہ توانائی کاربن ڈائی آکسائیڈ اور پانی کو جوڑ کر گلوکوز بنانے میں استعمال ہوتی ہے۔",
+   "ro": "Chlorophyll, jo chloroplast mein paya jane wala sabz rang hai, sooraj ki roshni jazb karta hai. Yeh tawanai carbon dioxide aur pani ko jod kar glucose banane mein istemaal hoti hai."
+  },
+  {
+   "t": "eq",
+   "en": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+   "ur": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+   "ro": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂"
+  }
+ ],
+ "summary": [
+  {
+   "ur": "پودا دھوپ، پانی اور ہوا کی کاربن ڈائی آکسائیڈ سے اپنا کھانا (گلوکوز) خود بناتا ہے۔",
+   "ro": "Paudha dhoop, pani aur hawa ki carbon dioxide se apna khana (glucose) khud banata hai.",
+   "en": "A plant makes its own food (glucose) from sunlight, water and carbon dioxide."
+  },
+  {
+   "ur": "اس کام میں پتوں کا سبز رنگ کلوروفل دھوپ کو پکڑتا ہے۔",
+   "ro": "Is kaam mein patton ka sabz rang chlorophyll dhoop ko pakadta hai.",
+   "en": "Chlorophyll, the green in leaves, catches the sunlight."
+  },
+  {
+   "ur": "کھانا بنتے وقت پودا آکسیجن باہر چھوڑتا ہے، جو ہم سانس میں لیتے ہیں۔",
+   "ro": "Khana bante waqt paudha oxygen bahar chhodta hai, jo hum saans mein lete hain.",
+   "en": "While making food the plant releases the oxygen we breathe."
+  }
+ ],
+ "todo": {
+  "label": {
+   "ur": "امتحان کے لیے",
+   "ro": "Imtihaan ke liye",
+   "en": "For the exam"
+  },
+  "text": {
+   "ur": "مساوات یاد کریں اور خود لکھ کر دیکھیں۔",
+   "ro": "Musaawaat yaad karen aur khud likh kar dekhen.",
+   "en": "Memorise the equation and write it out yourself."
+  }
+ },
+ "terms": [
+  {
+   "term": {
+    "ur": "کلوروفل",
+    "ro": "Chlorophyll",
+    "en": "Chlorophyll"
+   },
+   "meaning": {
+    "ur": "پتوں کا سبز رنگ، جو دھوپ کی توانائی پکڑتا ہے۔",
+    "ro": "Patton ka sabz rang, jo dhoop ki tawanai pakadta hai.",
+    "en": "The green pigment in leaves that captures light energy."
+   }
+  },
+  {
+   "term": {
+    "ur": "گلوکوز",
+    "ro": "Glucose",
+    "en": "Glucose"
+   },
+   "meaning": {
+    "ur": "شکر کی ایک قسم، جو پودے کی خوراک ہے۔",
+    "ro": "Shakar ki ek qism, jo paudhe ki khuraak hai.",
+    "en": "A kind of sugar that is the plant's food."
+   }
+  },
+  {
+   "term": {
+    "ur": "کلوروپلاسٹ",
+    "ro": "Chloroplast",
+    "en": "Chloroplast"
+   },
+   "meaning": {
+    "ur": "پتے کے خلیے کا چھوٹا سا حصہ، جہاں کھانا بنتا ہے۔",
+    "ro": "Patte ke khaliye ka chhota sa hissa, jahan khana banta hai.",
+    "en": "The small part of a leaf cell where food is made."
+   }
+  }
+ ],
+ "caution": null
+}

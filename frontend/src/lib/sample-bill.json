@@ -1,0 +1,197 @@
+{
+ "doc_type": "bill",
+ "title": {
+  "ur": "بجلی کا بل",
+  "ro": "Bijli ka bill",
+  "en": "Electricity bill"
+ },
+ "lines": [
+  {
+   "t": "head",
+   "en": "City Electric Supply Co. — ELECTRICITY BILL",
+   "ur": "سٹی الیکٹرک سپلائی کمپنی — بجلی کا بل",
+   "ro": "City Electric Supply Company — Bijli ka bill"
+  },
+  {
+   "t": "kv",
+   "en": "Consumer Name",
+   "ur": "صارف کا نام",
+   "ro": "Saarif ka naam",
+   "ven": "Muhammad Ahmed",
+   "vur": "محمد احمد",
+   "vro": "Muhammad Ahmed"
+  },
+  {
+   "t": "kv",
+   "en": "Reference No.",
+   "ur": "حوالہ نمبر",
+   "ro": "Hawala number",
+   "ven": "04 12345 6789000",
+   "vur": "04 12345 6789000",
+   "vro": "04 12345 6789000"
+  },
+  {
+   "t": "kv",
+   "en": "Billing Month",
+   "ur": "بل کا مہینہ",
+   "ro": "Bill ka maheena",
+   "ven": "NOV 2026",
+   "vur": "نومبر 2026",
+   "vro": "November 2026"
+  },
+  {
+   "t": "kv",
+   "en": "Units Consumed",
+   "ur": "استعمال شدہ یونٹ",
+   "ro": "Istemaal shuda unit",
+   "ven": "312",
+   "vur": "312",
+   "vro": "312"
+  },
+  {
+   "t": "kv",
+   "en": "Meter Reading",
+   "ur": "میٹر کی ریڈنگ",
+   "ro": "Meter ki reading",
+   "ven": "4,120 → 4,432",
+   "vur": "4,120 → 4,432",
+   "vro": "4,120 → 4,432"
+  },
+  {
+   "t": "kv",
+   "en": "Energy Charges",
+   "ur": "بجلی کی قیمت",
+   "ro": "Bijli ki qeemat",
+   "ven": "6,240",
+   "vur": "6,240",
+   "vro": "6,240"
+  },
+  {
+   "t": "kv",
+   "en": "Fuel Price Adjustment",
+   "ur": "ایندھن کی قیمت میں ردوبدل",
+   "ro": "Eendhan ki qeemat mein radd-o-badal",
+   "ven": "780",
+   "vur": "780",
+   "vro": "780"
+  },
+  {
+   "t": "kv",
+   "en": "GST (17%)",
+   "ur": "جی ایس ٹی (17٪)",
+   "ro": "GST (17 fisad)",
+   "ven": "1,193",
+   "vur": "1,193",
+   "vro": "1,193"
+  },
+  {
+   "t": "total",
+   "en": "TOTAL PAYABLE",
+   "ur": "کل قابلِ ادائیگی رقم",
+   "ro": "Kul qabil-e-adaigi raqam",
+   "ven": "Rs. 8,213",
+   "vur": "روپے 8,213",
+   "vro": "Rs 8,213"
+  },
+  {
+   "t": "kv",
+   "en": "Due Date",
+   "ur": "آخری تاریخ",
+   "ro": "Aakhri tareekh",
+   "ven": "05 DEC 2026",
+   "vur": "5 دسمبر 2026",
+   "vro": "5 December 2026"
+  },
+  {
+   "t": "kv",
+   "en": "Late Payment Surcharge",
+   "ur": "دیر سے ادائیگی پر جرمانہ",
+   "ro": "Dair se adaigi par jurmana",
+   "ven": "410",
+   "vur": "410",
+   "vro": "410"
+  },
+  {
+   "t": "kv",
+   "en": "Payable After Due Date",
+   "ur": "آخری تاریخ کے بعد ادائیگی",
+   "ro": "Aakhri tareekh ke baad adaigi",
+   "ven": "Rs. 8,623",
+   "vur": "روپے 8,623",
+   "vro": "Rs 8,623"
+  }
+ ],
+ "summary": [
+  {
+   "ur": "اس مہینے آپ نے 312 یونٹ بجلی استعمال کی۔",
+   "ro": "Is maheene aap ne 312 unit bijli istemaal ki.",
+   "en": "You used 312 units of electricity this month."
+  },
+  {
+   "ur": "کل رقم 8,213 روپے ہے، جس میں 1,193 روپے ٹیکس شامل ہے۔",
+   "ro": "Kul raqam 8,213 rupay hai, jis mein 1,193 rupay tax shamil hai.",
+   "en": "The total is Rs. 8,213, which includes Rs. 1,193 tax."
+  },
+  {
+   "ur": "5 دسمبر تک جمع کرائیں تو جرمانہ نہیں لگے گا۔",
+   "ro": "5 December tak jama karaayen to jurmana nahi lagega.",
+   "en": "Pay by 5 December and no surcharge applies."
+  },
+  {
+   "ur": "دیر ہوئی تو 410 روپے جرمانہ لگ کر رقم 8,623 ہو جائے گی۔",
+   "ro": "Dair hui to 410 rupay jurmana lag kar raqam 8,623 ho jayegi.",
+   "en": "If late, a Rs. 410 surcharge makes it Rs. 8,623."
+  }
+ ],
+ "todo": {
+  "label": {
+   "ur": "آپ کو کیا کرنا ہے",
+   "ro": "Aap ko kya karna hai",
+   "en": "What you should do"
+  },
+  "text": {
+   "ur": "5 دسمبر سے پہلے بل جمع کرائیں۔",
+   "ro": "5 December se pehle bill jama karaayen.",
+   "en": "Pay the bill before 5 December."
+  }
+ },
+ "terms": [
+  {
+   "term": {
+    "ur": "جی ایس ٹی",
+    "ro": "GST",
+    "en": "GST"
+   },
+   "meaning": {
+    "ur": "حکومت کا ٹیکس، جو بل کی رقم پر لگتا ہے۔",
+    "ro": "Hukumat ka tax, jo bill ki raqam par lagta hai.",
+    "en": "A government tax added to the bill amount."
+   }
+  },
+  {
+   "term": {
+    "ur": "جرمانہ",
+    "ro": "Jurmana",
+    "en": "Surcharge"
+   },
+   "meaning": {
+    "ur": "آخری تاریخ کے بعد دیر سے جمع کرانے پر لگنے والی اضافی رقم۔",
+    "ro": "Aakhri tareekh ke baad dair se jama karane par lagne wali izafi raqam.",
+    "en": "Extra money charged for paying after the due date."
+   }
+  },
+  {
+   "term": {
+    "ur": "یونٹ",
+    "ro": "Unit",
+    "en": "Unit"
+   },
+   "meaning": {
+    "ur": "بجلی ناپنے کا پیمانہ۔ ایک یونٹ یعنی ایک کلو واٹ بجلی ایک گھنٹے کی۔",
+    "ro": "Bijli naapne ka paimana. Ek unit yaani ek kilowatt bijli ek ghante ki.",
+    "en": "The measure of electricity. One unit is one kilowatt used for one hour."
+   }
+  }
+ ],
+ "caution": null
+}

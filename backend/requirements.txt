@@ -1,0 +1,14 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy[asyncio]>=2.0
+aiosqlite>=0.20        # dev database (SQLite)
+alembic>=1.13        # database migrations
+asyncpg>=0.29          # production database (PostgreSQL / Neon / Supabase free tier)
+redis>=5.0
+argon2-cffi>=23.1      # password hashing
+pyjwt>=2.8
+pydantic-settings>=2.3
+python-multipart>=0.0.9
+pillow>=10.3           # validates and cleans uploaded images
+httpx>=0.27            # calls Gemini + (optional) edge-tts-less free TTS
+email-validator>=2.1

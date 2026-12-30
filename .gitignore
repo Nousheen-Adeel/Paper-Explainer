@@ -1,0 +1,18 @@
+node_modules/
+.next/
+__pycache__/
+*.db
+*.db-wal
+*.db-shm
+.env
+.venv/
+
+
+
+    *.mp4
+    .env.local
+    *.tsbuildinfo
+    - *.mp4: Ye video files hain, repo mein zaroorat nahi.
+    - .env.local: frontend/.env.local abhi ignore nahi hai. Is mein sirf localhost ka URL hai, koi secret nahi, lekin aam tareeqa ise ignore karna hai.
+    - *.tsbuildinfo: TypeScript ki build file hai, repo mein zaroorat nahi.
+
