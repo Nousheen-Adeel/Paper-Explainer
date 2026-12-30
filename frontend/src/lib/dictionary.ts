@@ -4,7 +4,7 @@ const d = (ur: string, ro: string, en: string) => ({ ur, ro, en });
 
 export const DICT = {
   // ---- global ----
-  brand: d("سمجھ نامہ", "Samajh Nama", "Samajh Nama"),
+  brand: d("سمجھ نامہ", "Samajh Nama", "Paper Explainer"),   // English readers get a name that says what it does
   nav_home: d("گھر", "Ghar", "Home"),
   nav_student: d("طالب علم", "Talib-e-ilm", "Student"),
   nav_show: d("کاغذ دکھائیں", "Kaghaz dikhayen", "Scan paper"),
@@ -34,7 +34,7 @@ export const DICT = {
   s3: d("سنیں اور سمجھیں", "Sunen aur samjhen", "Listen and understand"),
   s3b: d("خلاصہ، آسان لفظوں میں وضاحت اور آواز۔", "Khulasa, aasan lafzon mein wazahat aur awaaz.", "A summary, plain-word explanations and voice."),
   kinds_title: d("کون سا کاغذ الجھن دیتا ہے؟", "Kaun sa kaghaz uljhan deta hai?", "Which paper confuses you?"),
-  kinds_lead: d("جو کاغذ آپ کے سامنے آئے، سمجھ نامہ اسے اسی کی شکل میں اردو بنا دے گا۔", "Jo kaghaz aap ke saamne aaye, Samajh Nama use usi ki shakal mein Urdu bana dega.", "Whatever paper lands in front of you, Samajh Nama turns it into Urdu in its own layout."),
+  kinds_lead: d("جو کاغذ آپ کے سامنے آئے، سمجھ نامہ اسے اسی کی شکل میں اردو بنا دے گا۔", "Jo kaghaz aap ke saamne aaye, Samajh Nama use usi ki shakal mein Urdu bana dega.", "Whatever paper lands in front of you, Paper Explainer turns it into Urdu in its own layout."),
   k1: d("بجلی گیس کے بل", "Bijli gas ke bill", "Utility bills"), k1b: d("کتنی رقم، کب تک", "Kitni raqam, kab tak", "How much, by when"),
   k2: d("لیب رپورٹ", "Lab report", "Lab reports"), k2b: d("ہر ٹیسٹ کا مطلب", "Har test ka matlab", "What each test is"),
   k3: d("بینک کے خط", "Bank ke khat", "Bank letters"), k3b: d("شرائط اور فیس", "Sharaait aur fees", "Terms and fees"),
@@ -57,7 +57,7 @@ export const DICT = {
   f_med: d("لیب رپورٹ میں فیصلہ نہیں، صرف رپورٹ کی اپنی حدیں", "Lab report mein faisla nahi, sirf report ki apni hadden", "Lab reports: no diagnosis, only the printed ranges"),
   f_student: d("طلبہ کے لیے کتاب کا صفحہ اور آواز", "Talba ke liye kitab ka safha aur awaaz", "Textbook pages and voice for students"),
   f_privacy: d("آپ کی تصویر محفوظ نہیں کی جاتی", "Aap ki tasveer mehfooz nahi ki jati", "Your photo is never stored"),
-  col_us: d("سمجھ نامہ", "Samajh Nama", "Samajh Nama"),
+  col_us: d("سمجھ نامہ", "Samajh Nama", "Paper Explainer"),
   col_tr: d("عام ترجمہ ایپ", "Aam tarjuma app", "Generic translator"),
   col_ai: d("عام AI چیٹ", "Aam AI chat", "Generic AI chat"),
   yes: d("ہاں", "Haan", "Yes"), no: d("نہیں", "Nahin", "No"), part: d("کبھی کبھی", "Kabhi kabhi", "Sometimes"),

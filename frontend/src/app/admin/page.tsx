@@ -29,7 +29,7 @@ const fmt = (s: string, lang: string) => new Date(s).toLocaleString(lang === "ur
 function Overview() {
   const { t } = useI18n();
   const [s, setS] = useState<Stats | null>(null);
-  useEffect(() => { api<Stats>("/admin/stats").then(setS); }, []);
+  useEffect(() => { api<Stats>("/admin/stats").then(setS).catch(() => {}); }, []);
   if (!s) return <p>{t("loading")}</p>;
   const max = Math.max(1, ...s.daily.map((d) => d.count));
   const cards: [keyof typeof DICT, number][] = [["st_users", s.users_total], ["st_active", s.users_active], ["st_admins", s.admins], ["st_docs", s.documents_total], ["st_7d", s.documents_7d], ["st_demo", s.demo_documents]];
@@ -51,7 +51,7 @@ function Users({ me }: { me: User }) {
   const { t, lang } = useI18n();
   const [q, setQ] = useState(""); const [page, setPage] = useState(1);
   const [data, setData] = useState<Page<User> | null>(null); const [err, setErr] = useState("");
-  const load = useCallback(() => api<Page<User>>(`/admin/users?q=${encodeURIComponent(q)}&page=${page}&page_size=10`).then(setData), [q, page]);
+  const load = useCallback(() => api<Page<User>>(`/admin/users?q=${encodeURIComponent(q)}&page=${page}&page_size=10`).then(setData).catch(() => {}), [q, page]);
   useEffect(() => { const h = setTimeout(load, 250); return () => clearTimeout(h); }, [load]);   // debounce typing
   const patch = async (id: number, body: object) => {
     setErr("");
@@ -93,7 +93,7 @@ function Users({ me }: { me: User }) {
 function Docs() {
   const { t, lang } = useI18n();
   const [page, setPage] = useState(1); const [d, setD] = useState<Page<AdminDoc> | null>(null);
-  useEffect(() => { api<Page<AdminDoc>>(`/admin/documents?page=${page}&page_size=10`).then(setD); }, [page]);
+  useEffect(() => { api<Page<AdminDoc>>(`/admin/documents?page=${page}&page_size=10`).then(setD).catch(() => {}); }, [page]);
   return (
     <>
       <div className="tw"><table>
@@ -109,7 +109,7 @@ function Docs() {
 function AuditLog() {
   const { t, lang } = useI18n();
   const [page, setPage] = useState(1); const [d, setD] = useState<Page<Audit> | null>(null);
-  useEffect(() => { api<Page<Audit>>(`/admin/audit?page=${page}&page_size=15`).then(setD); }, [page]);
+  useEffect(() => { api<Page<Audit>>(`/admin/audit?page=${page}&page_size=15`).then(setD).catch(() => {}); }, [page]);
   return (
     <>
       <div className="tw"><table>

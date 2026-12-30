@@ -1,8 +1,9 @@
 {
   "functions": {
-    "index.py": {
+    "api/index.py": {
       "maxDuration": 120,
       "excludeFiles": "{tests/**,alembic/**,.env*}"
     }
-  }
+  },
+  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }]
 }

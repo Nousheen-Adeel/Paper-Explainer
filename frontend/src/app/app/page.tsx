@@ -44,7 +44,7 @@ export default function Dashboard() {
         document.getElementById("ownkey")?.scrollIntoView({ behavior: "smooth", block: "center" });
     } finally { timers.forEach(clearTimeout); }
   };
-  const remove = async (id: number) => { await api(`/documents/${id}`, { method: "DELETE" }); load(); };
+  const remove = async (id: number) => { try { await api(`/documents/${id}`, { method: "DELETE" }); await load(); } catch (x) { setErr(errText(t, x)); } };
 
   if (!user) return <main className="wrap" style={{ paddingTop: 90 }}><p className="center">{t("loading")}</p></main>;
   const pct = quota.limit ? Math.min(100, (quota.used / quota.limit) * 100) : 0;

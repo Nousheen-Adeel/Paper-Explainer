@@ -32,7 +32,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const register = useCallback(async (email: string, name: string, password: string) =>
     apply(await api<AuthOut>("/auth/register", { method: "POST", body: JSON.stringify({ email, name, password }) })), []);
   const logout = useCallback(async () => {
-    try { await api("/auth/logout", { method: "POST" }); } finally { setToken(null); setUser(null); try { localStorage.removeItem("sn-s"); } catch {} }
+    // Offline or server down: still log out on this device instead of crashing the page.
+    try { await api("/auth/logout", { method: "POST" }); } catch {} finally { setToken(null); setUser(null); try { localStorage.removeItem("sn-s"); } catch {} }
   }, []);
 
   return <AuthCtx.Provider value={{ user, ready, login, register, logout }}>{children}</AuthCtx.Provider>;

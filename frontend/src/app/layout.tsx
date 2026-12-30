@@ -13,7 +13,7 @@ const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "600"], display
 const serif = Lora({ subsets: ["latin"], weight: ["400", "600"], display: "swap", variable: "--f-serif" });
 
 export const metadata: Metadata = {
-  title: "سمجھ نامہ | Samajh Nama",
+  title: "سمجھ نامہ | Paper Explainer",
   description: "Photograph any paper and read it in Urdu, Roman Urdu or English, in the same layout, with a plain summary.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
